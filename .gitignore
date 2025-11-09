@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+storage/queue.db
+storage/logs/*
+.env

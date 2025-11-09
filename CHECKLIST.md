@@ -1,0 +1,9 @@
+- [ ] Working CLI (python3 -m src.queuectl)
+- [ ] Persistent job storage (storage/queue.db)
+- [ ] Multiple worker support (worker start --count N)
+- [ ] Retry mechanism with exponential backoff
+- [ ] Dead Letter Queue (dlq list / dlq retry)
+- [ ] Configuration management (config set/get/list)
+- [ ] CLI help texts (use --help)
+- [ ] README.md with instructions
+- [ ] Minimal tests in tests/
